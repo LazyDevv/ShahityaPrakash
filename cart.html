@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart – Shahitya Prakash</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Review the items in your cart and update quantities before proceeding to checkout.">
+</head>
+<body>
+  <!-- Reuse header -->
+  <div class="top-bar">Free shipping on orders over BDT 800 - Join our membership for exclusive perks!</div>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html" aria-label="Shahitya Prakash home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="presentation">
+            <defs>
+              <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f4a259"/>
+                <stop offset="100%" stop-color="#d36b1f"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="10" width="22" height="44" rx="4" fill="url(#brandGradient)"/>
+            <rect x="26" y="10" width="32" height="44" rx="4" fill="none" stroke="#f4a259" stroke-width="3"/>
+            <path d="M14 18h14M14 28h14M14 38h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Shahitya Prakash</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item nav-item--flyout">
+          <button class="nav-trigger" type="button" data-flyout="genres" aria-haspopup="true" aria-expanded="false">
+            Browse
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <div class="nav-flyout" id="flyout-genres">
+            <div class="flyout-group">
+              <span class="flyout-title">Genres</span>
+              <a href="product.html#fiction">Literary Fiction</a>
+              <a href="product.html#thrillers">Mystery &amp; Thrillers</a>
+              <a href="product.html#romance">Romance</a>
+              <a href="product.html#fantasy">Fantasy &amp; Sci-Fi</a>
+              <a href="product.html#nonfiction">Non-Fiction</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">For Readers</span>
+              <a href="product.html#bestsellers">Bestsellers</a>
+              <a href="#">Bangladeshi Authors</a>
+              <a href="#">Young Readers</a>
+              <a href="#">Academic &amp; Reference</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">Collections</span>
+              <a href="#">Signed Editions</a>
+              <a href="#">Collector's Shelf</a>
+              <a href="#">Award Winners</a>
+              <a href="#">Seasonal Picks</a>
+              <a href="#">Staff Favourites</a>
+            </div>
+          </div>
+        </div>
+        
+        <a href="product.html#bestsellers">Bestsellers</a>
+        
+        <a href="#">Kids</a>
+        
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-menu-button" data-toggle="mobile-menu" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect y="5" width="24" height="2" rx="1"/>
+            <rect y="11" width="24" height="2" rx="1"/>
+            <rect y="17" width="24" height="2" rx="1"/>
+          </svg>
+        </button>
+        <button class="icon-button lang-toggle" aria-label="Change language" data-toggle="language">
+          <span>EN</span>
+        </button>
+        <div class="account-actions" data-auth-state>
+          <button class="pill-link auth-login" type="button">Login</button>
+          <button class="pill-link pill-link--accent auth-register" type="button">Register</button>
+          
+          <div class="account-menu" hidden>
+            <button class="icon-button account-toggle" type="button" data-toggle="account-menu" aria-haspopup="true" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="account-dropdown" role="menu">
+              <span class="account-greeting">Welcome back</span>
+              <a href="#" role="menuitem">Wishlist</a>
+              <a href="#" role="menuitem">Past Orders</a>
+              <a href="#" role="menuitem">Saved Addresses</a>
+              <a href="#" role="menuitem">Profile Settings</a>
+              <button type="button" class="account-signout" data-auth="dropdown-logout" role="menuitem">Sign Out</button>
+            </div>
+          </div>
+        </div>
+        <div class="search-wrapper">
+          <button class="icon-button search-toggle" data-toggle="search" aria-label="Toggle search" aria-expanded="false" aria-controls="header-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <form class="search-form" id="header-search" role="search">
+            <input type="search" placeholder="Search by title, author or ISBN..." aria-label="Search books">
+            <button type="submit" aria-label="Submit search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+        <a href="cart.html" class="icon-button" aria-label="View cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.5"/>
+            <circle cx="19" cy="21" r="1.5"/>
+            <path d="M3 4h2l2.4 11.2a2 2 0 001.96 1.6H19a2 2 0 001.97-1.64L22 7H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    </nav>
+  </header>
+
+  <section style="padding-top: 2rem;">
+    <div style="display: flex; flex-wrap: wrap; gap: 3rem;">
+      <!-- Cart items table -->
+      <div style="flex: 2 1 500px;">
+        <table class="cart-table" style="width: 100%; border-collapse: collapse;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--muted); text-align: left;">
+              <th style="padding: 0.75rem 0;">Item</th>
+              <th style="padding: 0.75rem 0;">Price (BDT)</th>
+              <th style="padding: 0.75rem 0;">Quantity</th>
+              <th style="padding: 0.75rem 0;">Total (BDT)</th>
+              <th style="padding: 0.75rem 0;"></th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Sample rows; data-price attribute used by script to compute totals -->
+            <tr data-price="550">
+              <td style="padding: 1rem 0; display: flex; align-items: center; gap: 1rem;">
+                <img src="assets/pride_prejudice.jpg" alt="Pride and Prejudice" style="width: 60px; height: 80px; object-fit: cover; border-radius: 12px;">
+                <div>
+                  <div style="font-weight: 600;">Pride &amp; Prejudice</div>
+                  <small style="color: var(--secondary);">By Jane Austen</small>
+                </div>
+              </td>
+              <td style="padding: 1rem 0;">550</td>
+              <td style="padding: 1rem 0;">
+                <div style="display: flex; align-items: center; border: 1px solid var(--muted); border-radius: 12px; overflow: hidden; width: max-content;">
+                  <button class="qty-decrease" style="padding: 0.3rem 0.5rem; background: none; border: none; cursor: pointer;">-</button>
+                  <input type="number" class="qty-input" min="1" value="1" style="width: 2rem; text-align: center; border: none; outline: none;">
+                  <button class="qty-increase" style="padding: 0.3rem 0.5rem; background: none; border: none; cursor: pointer;">+</button>
+                </div>
+              </td>
+              <td class="line-total" style="padding: 1rem 0;">550.00</td>
+              <td style="padding: 1rem 0; text-align: center;">
+                <button class="remove-item" style="background: none; border: none; cursor: pointer; color: var(--primary);">Remove</button>
+              </td>
+            </tr>
+            <tr data-price="580">
+              <td style="padding: 1rem 0; display: flex; align-items: center; gap: 1rem;">
+                <img src="assets/moby_dick.jpg" alt="Moby Dick" style="width: 60px; height: 80px; object-fit: cover; border-radius: 12px;">
+                <div>
+                  <div style="font-weight: 600;">Moby‑Dick</div>
+                  <small style="color: var(--secondary);">By Herman Melville</small>
+                </div>
+              </td>
+              <td style="padding: 1rem 0;">580</td>
+              <td style="padding: 1rem 0;">
+                <div style="display: flex; align-items: center; border: 1px solid var(--muted); border-radius: 12px; overflow: hidden; width: max-content;">
+                  <button class="qty-decrease" style="padding: 0.3rem 0.5rem; background: none; border: none; cursor: pointer;">-</button>
+                  <input type="number" class="qty-input" min="1" value="1" style="width: 2rem; text-align: center; border: none; outline: none;">
+                  <button class="qty-increase" style="padding: 0.3rem 0.5rem; background: none; border: none; cursor: pointer;">+</button>
+                </div>
+              </td>
+              <td class="line-total" style="padding: 1rem 0;">580.00</td>
+              <td style="padding: 1rem 0; text-align: center;">
+                <button class="remove-item" style="background: none; border: none; cursor: pointer; color: var(--primary);">Remove</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- Order summary -->
+      <div style="flex: 1 1 300px; background-color: var(--muted); padding: 1.5rem; border-radius: 12px;">
+        <h3 style="margin-bottom: 1rem; font-size: 1.3rem; color: var(--secondary);">Order Summary</h3>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Subtotal</span>
+          <span>BDT <span class="subtotal">0.00</span></span>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Shipping</span>
+          <span>Free</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 1rem;">
+          <span>Total</span>
+          <span>BDT <span class="total">0.00</span></span>
+        </div>
+        <a href="checkout.html" class="btn btn-primary" style="width: 100%; text-align: center; display: block;">Proceed to Checkout</a>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--secondary);">Spend BDT 800 or more to qualify for free shipping.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Shahitya Prakash</h4>
+        <p>Your trusted online bookstore bringing knowledge and stories to your doorstep.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li></li>
+          <li></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>Email: support@Shahitya Prakash.com</li>
+          <li>Phone: +880 123 456 789</li>
+          <li>Address: 123 Book Street, Dhaka</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

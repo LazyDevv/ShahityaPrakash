@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Shahitya Prakash</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Complete your order with secure payment and a final review of your Shahitya Prakash basket.">
+</head>
+<body>
+  <div class="top-bar">Free shipping on orders over BDT 800 - Join our membership for exclusive perks!</div>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html" aria-label="Shahitya Prakash home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="presentation">
+            <defs>
+              <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f4a259"/>
+                <stop offset="100%" stop-color="#d36b1f"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="10" width="22" height="44" rx="4" fill="url(#brandGradient)"/>
+            <rect x="26" y="10" width="32" height="44" rx="4" fill="none" stroke="#f4a259" stroke-width="3"/>
+            <path d="M14 18h14M14 28h14M14 38h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Shahitya Prakash</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item nav-item--flyout">
+          <button class="nav-trigger" type="button" data-flyout="genres" aria-haspopup="true" aria-expanded="false">
+            Browse
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <div class="nav-flyout" id="flyout-genres">
+            <div class="flyout-group">
+              <span class="flyout-title">Genres</span>
+              <a href="product.html#fiction">Literary Fiction</a>
+              <a href="product.html#thrillers">Mystery &amp; Thrillers</a>
+              <a href="product.html#romance">Romance</a>
+              <a href="product.html#fantasy">Fantasy &amp; Sci-Fi</a>
+              <a href="product.html#nonfiction">Non-Fiction</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">For Readers</span>
+              <a href="product.html#bestsellers">Bestsellers</a>
+              <a href="#">Bangladeshi Authors</a>
+              <a href="#">Young Readers</a>
+              <a href="#">Academic &amp; Reference</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">Collections</span>
+              <a href="#">Signed Editions</a>
+              <a href="#">Collector's Shelf</a>
+              <a href="#">Award Winners</a>
+              <a href="#">Seasonal Picks</a>
+              <a href="#">Staff Favourites</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="product.html#bestsellers">Bestsellers</a>
+
+        <a href="#">Kids</a>
+
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-menu-button" data-toggle="mobile-menu" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect y="5" width="24" height="2" rx="1"/>
+            <rect y="11" width="24" height="2" rx="1"/>
+            <rect y="17" width="24" height="2" rx="1"/>
+          </svg>
+        </button>
+        <button class="icon-button lang-toggle" aria-label="Change language" data-toggle="language">
+          <span>EN</span>
+        </button>
+        <div class="account-actions" data-auth-state>
+          <button class="pill-link auth-login" type="button">Login</button>
+          <button class="pill-link pill-link--accent auth-register" type="button">Register</button>
+          
+          <div class="account-menu" hidden>
+            <button class="icon-button account-toggle" type="button" data-toggle="account-menu" aria-haspopup="true" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="account-dropdown" role="menu">
+              <span class="account-greeting">Welcome back</span>
+              <a href="#" role="menuitem">Wishlist</a>
+              <a href="#" role="menuitem">Past Orders</a>
+              <a href="#" role="menuitem">Saved Addresses</a>
+              <a href="#" role="menuitem">Profile Settings</a>
+              <button type="button" class="account-signout" data-auth="dropdown-logout" role="menuitem">Sign Out</button>
+            </div>
+          </div>
+        </div>
+        <div class="search-wrapper">
+          <button class="icon-button search-toggle" data-toggle="search" aria-label="Toggle search" aria-expanded="false" aria-controls="header-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <form class="search-form" id="header-search" role="search">
+            <input type="search" placeholder="Search by title, author or ISBN..." aria-label="Search books">
+            <button type="submit" aria-label="Submit search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+        <a href="cart.html" class="icon-button" aria-label="View cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.5"/>
+            <circle cx="19" cy="21" r="1.5"/>
+            <path d="M3 4h2l2.4 11.2a2 2 0 001.96 1.6H19a2 2 0 001.97-1.64L22 7H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="checkout-progress" aria-label="Checkout progress">
+    <div class="checkout-step completed">
+      <span class="checkout-step__badge">1</span>
+      <span class="checkout-step__label">Cart</span>
+    </div>
+    <div class="checkout-progress__divider" aria-hidden="true"></div>
+    <div class="checkout-step completed">
+      <span class="checkout-step__badge">2</span>
+      <span class="checkout-step__label">Details</span>
+    </div>
+    <div class="checkout-progress__divider" aria-hidden="true"></div>
+    <div class="checkout-step current">
+      <span class="checkout-step__badge">3</span>
+      <span class="checkout-step__label">Payment</span>
+    </div>
+    <div class="checkout-progress__divider upcoming" aria-hidden="true"></div>
+    <div class="checkout-step upcoming">
+      <span class="checkout-step__badge">4</span>
+      <span class="checkout-step__label">Review</span>
+    </div>
+  </nav>
+
+  <section style="padding-top: 0;">
+    <div style="display: flex; flex-wrap: wrap; gap: 3rem; max-width: 1200px; margin: 0 auto;">
+      <div style="flex: 2 1 500px;">
+        <div class="checkout-section" data-step="2">
+          <h2>Shipping &amp; Contact Information</h2>
+          <p class="checkout-subtle">We use these details to deliver your books and share shipping updates.</p>
+          <form style="display: grid; gap: 1rem; grid-template-columns: 1fr 1fr;">
+            <div style="grid-column: span 2;">
+              <label for="fullName" style="display: block; margin-bottom: 0.25rem;">Full Name</label>
+              <input id="fullName" type="text" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div style="grid-column: span 2;">
+              <label for="address" style="display: block; margin-bottom: 0.25rem;">Address</label>
+              <input id="address" type="text" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="city" style="display: block; margin-bottom: 0.25rem;">City</label>
+              <input id="city" type="text" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="postal" style="display: block; margin-bottom: 0.25rem;">Postal Code</label>
+              <input id="postal" type="text" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="phone" style="display: block; margin-bottom: 0.25rem;">Phone</label>
+              <input id="phone" type="tel" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="email" style="display: block; margin-bottom: 0.25rem;">Email</label>
+              <input id="email" type="email" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+          </form>
+        </div>
+
+        <div class="checkout-section" data-step="3">
+          <h2>Payment Details</h2>
+          <p class="checkout-subtle">All transactions are encrypted and processed through trusted payment partners.</p>
+          <form style="display: grid; gap: 1rem; grid-template-columns: 1fr 1fr;">
+            <div style="grid-column: span 2;">
+              <label for="cardNumber" style="display: block; margin-bottom: 0.25rem;">Card Number</label>
+              <input id="cardNumber" type="text" placeholder="1234 5678 9012 3456" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="expiry" style="display: block; margin-bottom: 0.25rem;">Expiry Date</label>
+              <input id="expiry" type="text" placeholder="MM/YY" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+            <div>
+              <label for="cvc" style="display: block; margin-bottom: 0.25rem;">CVC</label>
+              <input id="cvc" type="text" placeholder="123" required style="width: 100%; padding: 0.7rem; border-radius: 12px; border: 1px solid var(--muted); background-color: var(--surface); color: var(--fg);">
+            </div>
+          </form>
+        </div>
+
+        <div class="checkout-section" data-step="4">
+          <h2>Review &amp; Confirm</h2>
+          <p class="checkout-subtle">Double-check everything before you place the order.</p>
+          <ul class="review-list">
+            <li><span>✓</span>Confirm your shipping address and preferred contact number.</li>
+            <li><span>✓</span>Glance over the books in your basket and any applied promotions.</li>
+            <li><span>✓</span>When you&rsquo;re ready, tap <strong>Place Order</strong> to finish up.</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="order-summary">
+        <h3>Order Summary</h3>
+        <div style="margin-bottom: 1rem;">
+          <div class="totals-row">
+            <span>Pride &amp; Prejudice x1</span>
+            <span>BDT 550</span>
+          </div>
+          <div class="totals-row">
+            <span>Moby-Dick x1</span>
+            <span>BDT 580</span>
+          </div>
+        </div>
+        <div class="totals-row"><strong>Subtotal</strong><strong>BDT 1,130</strong></div>
+        <div class="totals-row"><span>Shipping</span><span>Free</span></div>
+        <div class="totals-row order-total"><span>Total</span><span>BDT 1,130</span></div>
+        <button class="btn btn-primary" style="width: 100%; text-align: center;">Place Order</button>
+        <p class="fine-print">Securely processed by trusted payment providers.</p>
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Shahitya Prakash</h4>
+        <p>Your trusted online bookstore bringing knowledge and stories to your doorstep.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html#new">New Arrivals</a></li>
+          <li><a href="index.html#bestsellers">Bestsellers</a></li>
+          <li><a href="product.html">Browse Catalogue</a></li>
+          <li><a href="cart.html">Your Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>Email: support@shahityaprakash.com</li>
+          <li>Phone: +880 123 456 789</li>
+          <li>Address: 123 Book Street, Dhaka</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

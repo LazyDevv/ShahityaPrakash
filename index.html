@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shahitya Prakash – Discover Your Next Favourite Book</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Shahitya Prakash is your modern online bookstore. Explore bestsellers, new releases and timeless classics all in one place.">
+</head>
+  <body>
+    <!-- Top promotional bar -->
+    <div class="top-bar">Free shipping on orders over BDT 800 - Join our membership for exclusive perks!</div>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html" aria-label="Shahitya Prakash home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="presentation">
+            <defs>
+              <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f4a259"/>
+                <stop offset="100%" stop-color="#d36b1f"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="10" width="22" height="44" rx="4" fill="url(#brandGradient)"/>
+            <rect x="26" y="10" width="32" height="44" rx="4" fill="none" stroke="#f4a259" stroke-width="3"/>
+            <path d="M14 18h14M14 28h14M14 38h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Shahitya Prakash</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item nav-item--flyout">
+          <button class="nav-trigger" type="button" data-flyout="genres" aria-haspopup="true" aria-expanded="false">
+            Browse
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <div class="nav-flyout" id="flyout-genres">
+            <div class="flyout-group">
+              <span class="flyout-title">Genres</span>
+              <a href="product.html#fiction">Literary Fiction</a>
+              <a href="product.html#thrillers">Mystery &amp; Thrillers</a>
+              <a href="product.html#romance">Romance</a>
+              <a href="product.html#fantasy">Fantasy &amp; Sci-Fi</a>
+              <a href="product.html#nonfiction">Non-Fiction</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">For Readers</span>
+              <a href="product.html#bestsellers">Bestsellers</a>
+              
+              <a href="#">Bangladeshi Authors</a>
+              <a href="#">Young Readers</a>
+              <a href="#">Academic &amp; Reference</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">Collections</span>
+              <a href="#">Signed Editions</a>
+              <a href="#">Collector's Shelf</a>
+              <a href="#">Award Winners</a>
+              <a href="#">Seasonal Picks</a>
+              <a href="#">Staff Favourites</a>
+            </div>
+          </div>
+        </div>
+        
+        <a href="product.html#bestsellers">Bestsellers</a>
+        
+        <a href="#kids-shelf">Kids</a>
+        
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-menu-button" data-toggle="mobile-menu" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect y="5" width="24" height="2" rx="1"/>
+            <rect y="11" width="24" height="2" rx="1"/>
+            <rect y="17" width="24" height="2" rx="1"/>
+          </svg>
+        </button>
+        <button class="icon-button lang-toggle" aria-label="Change language" data-toggle="language">
+          <span>EN</span>
+        </button>
+        <div class="account-actions" data-auth-state>
+          <button class="pill-link auth-login" type="button">Login</button>
+          <button class="pill-link pill-link--accent auth-register" type="button">Register</button>
+          
+          <div class="account-menu" hidden>
+            <button class="icon-button account-toggle" type="button" data-toggle="account-menu" aria-haspopup="true" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="account-dropdown" role="menu">
+              <span class="account-greeting">Welcome back</span>
+              <a href="#" role="menuitem">Wishlist</a>
+              <a href="#" role="menuitem">Past Orders</a>
+              <a href="#" role="menuitem">Saved Addresses</a>
+              <a href="#" role="menuitem">Profile Settings</a>
+              <button type="button" class="account-signout" data-auth="dropdown-logout" role="menuitem">Sign Out</button>
+            </div>
+          </div>
+        </div>
+        <div class="search-wrapper">
+          <button class="icon-button search-toggle" data-toggle="search" aria-label="Toggle search" aria-expanded="false" aria-controls="header-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <form class="search-form" id="header-search" role="search">
+            <input type="search" placeholder="Search by title, author or ISBN..." aria-label="Search books">
+            <button type="submit" aria-label="Submit search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+        <a href="cart.html" class="icon-button" aria-label="View cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.5"/>
+            <circle cx="19" cy="21" r="1.5"/>
+            <path d="M3 4h2l2.4 11.2a2 2 0 001.96 1.6H19a2 2 0 001.97-1.64L22 7H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero section with story and CTA -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Discover Your Next Great Read</h1>
+      <p>From beloved classics to the latest bestsellers, Shahitya Prakash brings the world of books to your fingertips. Browse physical copies & enjoy exclusive member rewards.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="product.html">Explore Collection</a>
+        <a class="btn btn-secondary" href="#">Join Membership</a>
+      </div></section>
+
+  <!-- New Arrivals -->
+  <section class="book-shelf" id="new">
+    <div class="shelf-header">
+      <h2>New Arrivals</h2>
+      <p class="shelf-subtitle">Fresh from the presses and recent reissues our editors can&rsquo;t wait to place on your shelf.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141034379-L.jpg" alt="The Adventures of Sherlock Holmes cover" />
+        <h3>Sherlock Holmes</h3>
+        <p>Classic Mystery</p>
+        <div class="price">BDT 520</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg" alt="Moby-Dick cover" />
+        <h3>Moby-Dick</h3>
+        <p>Epic Adventure</p>
+        <div class="price">BDT 580</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780143131847-L.jpg" alt="Frankenstein cover" />
+        <h3>Frankenstein</h3>
+        <p>Gothic Science</p>
+        <div class="price">BDT 630</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg" alt="Dracula cover" />
+        <h3>Dracula</h3>
+        <p>Classic Horror</p>
+        <div class="price">BDT 600</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141199078-L.jpg" alt="Pride and Prejudice cover" />
+        <h3>Pride &amp; Prejudice</h3>
+        <p>Regency Romance</p>
+        <div class="price">BDT 550</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141439570-L.jpg" alt="The Picture of Dorian Gray cover" />
+        <h3>The Picture of Dorian Gray</h3>
+        <p>Oscar Wilde</p>
+        <div class="price">BDT 540</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Classics Carousel -->
+  <section class="book-shelf" id="classics">
+    <div class="shelf-header">
+      <h2>Classic Essentials</h2>
+      <p class="shelf-subtitle">Timeless narratives with the patina of library favourites.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141439600-L.jpg" alt="A Tale of Two Cities cover" />
+        <h3>A Tale of Two Cities</h3>
+        <p>Charles Dickens</p>
+        <div class="price">BDT 520</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780199535675-L.jpg" alt="Ulysses cover" />
+        <h3>Ulysses</h3>
+        <p>James Joyce</p>
+        <div class="price">BDT 740</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby cover" />
+        <h3>The Great Gatsby</h3>
+        <p>F. Scott Fitzgerald</p>
+        <div class="price">BDT 480</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984 cover" />
+        <h3>1984</h3>
+        <p>George Orwell</p>
+        <div class="price">BDT 520</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780060935467-L.jpg" alt="To Kill a Mockingbird cover" />
+        <h3>To Kill a Mockingbird</h3>
+        <p>Harper Lee</p>
+        <div class="price">BDT 590</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780143039990-L.jpg" alt="War and Peace cover" />
+        <h3>War and Peace</h3>
+        <p>Leo Tolstoy</p>
+        <div class="price">BDT 760</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Mystery -->
+  <section class="book-shelf" id="mystery">
+    <div class="shelf-header">
+      <h2>Mystery &amp; Nightfall</h2>
+      <p class="shelf-subtitle">Gripping noir, detective cases and chill-inducing thrillers.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780307454546-L.jpg" alt="The Girl with the Dragon Tattoo cover" />
+        <h3>Girl with the Dragon Tattoo</h3>
+        <p>Nordic Thriller</p>
+        <div class="price">BDT 620</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780062073488-L.jpg" alt="And Then There Were None cover" />
+        <h3>And Then There Were None</h3>
+        <p>Agatha Christie</p>
+        <div class="price">BDT 510</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg" alt="The Da Vinci Code cover" />
+        <h3>The Da Vinci Code</h3>
+        <p>Dan Brown</p>
+        <div class="price">BDT 560</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780312924584-L.jpg" alt="The Silence of the Lambs cover" />
+        <h3>The Silence of the Lambs</h3>
+        <p>Psychological Thriller</p>
+        <div class="price">BDT 600</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780679745587-L.jpg" alt="In Cold Blood cover" />
+        <h3>In Cold Blood</h3>
+        <p>Truman Capote</p>
+        <div class="price">BDT 540</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780141034325-L.jpg" alt="The Hound of the Baskervilles cover" />
+        <h3>The Hound of the Baskervilles</h3>
+        <p>Arthur Conan Doyle</p>
+        <div class="price">BDT 520</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
+  <section class="book-shelf" id="bestsellers-shelf">
+    <div class="shelf-header">
+      <h2>Store Bestsellers</h2>
+      <p class="shelf-subtitle">Customer favourites that fly off our shelves week after week.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg" alt="The Kite Runner cover" />
+        <h3>The Kite Runner</h3>
+        <p>Khaled Hosseini</p>
+        <div class="price">BDT 620</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg" alt="Educated cover" />
+        <h3>Educated</h3>
+        <p>Tara Westover</p>
+        <div class="price">BDT 580</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits cover" />
+        <h3>Atomic Habits</h3>
+        <p>James Clear</p>
+        <div class="price">BDT 550</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9781984822178-L.jpg" alt="Normal People cover" />
+        <h3>Normal People</h3>
+        <p>Sally Rooney</p>
+        <div class="price">BDT 520</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9781984878106-L.jpg" alt="Think Again cover" />
+        <h3>Think Again</h3>
+        <p>Adam Grant</p>
+        <div class="price">BDT 560</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg" alt="The Alchemist cover" />
+        <h3>The Alchemist</h3>
+        <p>Paulo Coelho</p>
+        <div class="price">BDT 530</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Kids -->
+  <section class="book-shelf" id="kids-shelf">
+    <div class="shelf-header">
+      <h2>Kids&rsquo; Corner</h2>
+      <p class="shelf-subtitle">Bright stories, bedtime favourites and adventure series for young readers.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780679824114-L.jpg" alt="Magic Tree House cover" />
+        <h3>Magic Tree House</h3>
+        <p>Mary Pope Osborne</p>
+        <div class="price">BDT 420</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780810993136-L.jpg" alt="Diary of a Wimpy Kid cover" />
+        <h3>Diary Of A Wimpy Kid</h3>
+        <p>Jeff Kinney</p>
+        <div class="price">BDT 460</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780142410318-L.jpg" alt="Charlie and the Chocolate Factory cover" />
+        <h3>Charlie &amp; The Chocolate Factory</h3>
+        <p>Roald Dahl</p>
+        <div class="price">BDT 440</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780694003617-L.jpg" alt="Goodnight Moon cover" />
+        <h3>Goodnight Moon</h3>
+        <p>Margaret Wise Brown</p>
+        <div class="price">BDT 360</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780399226908-L.jpg" alt="The Very Hungry Caterpillar cover" />
+        <h3>The Very Hungry Caterpillar</h3>
+        <p>Eric Carle</p>
+        <div class="price">BDT 380</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg" alt="Harry Potter and the Sorcerer's Stone cover" />
+        <h3>Harry Potter &amp; The Sorcerer&rsquo;s Stone</h3>
+        <p>J.K. Rowling</p>
+        <div class="price">BDT 520</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Staff Picks -->
+  <section class="book-shelf" id="staff-picks">
+    <div class="shelf-header">
+      <h2>Staff Picks</h2>
+      <p class="shelf-subtitle">Curated recommendations from our Shahitya Prakash booksellers.</p>
+    </div>
+    <div class="product-row shelf-row">
+      <article class="product-card shelf-card">
+        <img src="https://picsum.photos/seed/kite-runner/320/460" alt="The Kite Runner cover" />
+        <h3>The Kite Runner</h3>
+        <p>Khaled Hosseini</p>
+        <div class="price">BDT 620</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://picsum.photos/seed/educated/320/460" alt="Educated cover" />
+        <h3>Educated</h3>
+        <p>Tara Westover</p>
+        <div class="price">BDT 580</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://picsum.photos/seed/atomic-habits/320/460" alt="Atomic Habits cover" />
+        <h3>Atomic Habits</h3>
+        <p>James Clear</p>
+        <div class="price">BDT 550</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://picsum.photos/seed/normal-people/320/460" alt="Normal People cover" />
+        <h3>Normal People</h3>
+        <p>Sally Rooney</p>
+        <div class="price">BDT 520</div>
+      </article>
+      <article class="product-card shelf-card">
+        <img src="https://picsum.photos/seed/think-again/320/460" alt="Think Again cover" />
+        <h3>Think Again</h3>
+        <p>Adam Grant</p>
+        <div class="price">BDT 560</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Newsletter Signup -->
+  <section class="newsletter" id="contact">
+    <h2>Stay in the Loop</h2>
+    <p style="text-align: center; margin-bottom: 1rem;">Subscribe to receive exclusive discounts, author interviews and reading recommendations.</p>
+    <form>
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Shahitya Prakash</h4>
+        <p>Your trusted online bookstore bringing knowledge and stories to your doorstep.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li></li>
+          <li></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>Email: support@Shahitya Prakash.com</li>
+          <li>Phone: +880 123 456 789</li>
+          <li>Address: 123 Book Street, Dhaka</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

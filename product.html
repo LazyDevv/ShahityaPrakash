@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details – Shahitya Prakash</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="View book details, ratings and reviews. Add to cart or explore related titles at Shahitya Prakash.">
+</head>
+<body>
+  <!-- Navigation (reused from index for consistency) -->
+  <div class="top-bar">Free shipping on orders over BDT 800 - Join our membership for exclusive perks!</div>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html" aria-label="Shahitya Prakash home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="presentation">
+            <defs>
+              <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f4a259"/>
+                <stop offset="100%" stop-color="#d36b1f"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="10" width="22" height="44" rx="4" fill="url(#brandGradient)"/>
+            <rect x="26" y="10" width="32" height="44" rx="4" fill="none" stroke="#f4a259" stroke-width="3"/>
+            <path d="M14 18h14M14 28h14M14 38h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Shahitya Prakash</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item nav-item--flyout">
+          <button class="nav-trigger" type="button" data-flyout="genres" aria-haspopup="true" aria-expanded="false">
+            Browse
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <div class="nav-flyout" id="flyout-genres">
+            <div class="flyout-group">
+              <span class="flyout-title">Genres</span>
+              <a href="product.html#fiction">Literary Fiction</a>
+              <a href="product.html#thrillers">Mystery &amp; Thrillers</a>
+              <a href="product.html#romance">Romance</a>
+              <a href="product.html#fantasy">Fantasy &amp; Sci-Fi</a>
+              <a href="product.html#nonfiction">Non-Fiction</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">For Readers</span>
+              <a href="product.html#bestsellers">Bestsellers</a>
+              
+              <a href="#">Bangladeshi Authors</a>
+              <a href="#">Young Readers</a>
+              <a href="#">Academic &amp; Reference</a>
+            </div>
+            <div class="flyout-group">
+              <span class="flyout-title">Collections</span>
+              <a href="#">Signed Editions</a>
+              <a href="#">Collector's Shelf</a>
+              <a href="#">Award Winners</a>
+              <a href="#">Seasonal Picks</a>
+              <a href="#">Staff Favourites</a>
+            </div>
+          </div>
+        </div>
+        
+        <a href="product.html#bestsellers">Bestsellers</a>
+        
+        <a href="#">Kids</a>
+        
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-menu-button" data-toggle="mobile-menu" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect y="5" width="24" height="2" rx="1"/>
+            <rect y="11" width="24" height="2" rx="1"/>
+            <rect y="17" width="24" height="2" rx="1"/>
+          </svg>
+        </button>
+        <button class="icon-button lang-toggle" aria-label="Change language" data-toggle="language">
+          <span>EN</span>
+        </button>
+        <div class="account-actions" data-auth-state>
+          <button class="pill-link auth-login" type="button">Login</button>
+          <button class="pill-link pill-link--accent auth-register" type="button">Register</button>
+          
+          <div class="account-menu" hidden>
+            <button class="icon-button account-toggle" type="button" data-toggle="account-menu" aria-haspopup="true" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="account-dropdown" role="menu">
+              <span class="account-greeting">Welcome back</span>
+              <a href="#" role="menuitem">Wishlist</a>
+              <a href="#" role="menuitem">Past Orders</a>
+              <a href="#" role="menuitem">Saved Addresses</a>
+              <a href="#" role="menuitem">Profile Settings</a>
+              <button type="button" class="account-signout" data-auth="dropdown-logout" role="menuitem">Sign Out</button>
+            </div>
+          </div>
+        </div>
+        <div class="search-wrapper">
+          <button class="icon-button search-toggle" data-toggle="search" aria-label="Toggle search" aria-expanded="false" aria-controls="header-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <form class="search-form" id="header-search" role="search">
+            <input type="search" placeholder="Search by title, author or ISBN..." aria-label="Search books">
+            <button type="submit" aria-label="Submit search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+        <a href="cart.html" class="icon-button" aria-label="View cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.5"/>
+            <circle cx="19" cy="21" r="1.5"/>
+            <path d="M3 4h2l2.4 11.2a2 2 0 001.96 1.6H19a2 2 0 001.97-1.64L22 7H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+        </form>
+      </div>
+      
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Product details -->
+  <section class="product-detail" style="padding-top: 2rem;">
+    <div style="display: flex; flex-wrap: wrap; gap: 3rem;">
+      <!-- Gallery -->
+      <div style="flex: 1 1 300px;">
+        <img class="product-main-img" src="assets/pride_prejudice.jpg" alt="Pride &amp; Prejudice cover" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 2px 6px var(--card-shadow);">
+        <div class="product-thumbnails" style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+          <img src="assets/pride_prejudice.jpg" data-large="assets/pride_prejudice.jpg" alt="Pride &amp; Prejudice thumbnail" style="width: 70px; height: 100px; object-fit: cover; border-radius: 12px; cursor: pointer; border: 2px solid var(--primary);" class="active">
+          <img src="assets/moby_dick.jpg" data-large="assets/moby_dick.jpg" alt="Moby Dick thumbnail" style="width: 70px; height: 100px; object-fit: cover; border-radius: 12px; cursor: pointer;">
+          <img src="assets/dracula.jpg" data-large="assets/dracula.jpg" alt="Dracula thumbnail" style="width: 70px; height: 100px; object-fit: cover; border-radius: 12px; cursor: pointer;">
+        </div>
+      </div>
+      <!-- Details -->
+      <div style="flex: 1 1 400px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;">
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.25rem;">Pride &amp; Prejudice</h2>
+        <p style="color: var(--secondary); margin-bottom: 0.75rem;">Classic Novel</p>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 0.25rem; margin-bottom: 0.75rem;">
+          <!-- Star rating using inline svg icons -->
+          <svg width="16" height="16" fill="var(--primary)" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.363 1.118l1.286 3.966c.3.922-.755 1.688-1.538 1.118l-3.38-2.455a1 1 0 00-1.175 0l-3.38 2.455c-.782.57-1.838-.196-1.538-1.118l1.286-3.966a1 1 0 00-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg width="16" height="16" fill="var(--primary)" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.363 1.118l1.286 3.966c.3.922-.755 1.688-1.538 1.118l-3.38-2.455a1 1 0 00-1.175 0l-3.38 2.455c-.782.57-1.838-.196-1.538-1.118l1.286-3.966a1 1 0 00-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg width="16" height="16" fill="var(--primary)" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.363 1.118l1.286 3.966c.3.922-.755 1.688-1.538 1.118l-3.38-2.455a1 1 0 00-1.175 0l-3.38 2.455c-.782.57-1.838-.196-1.538-1.118l1.286-3.966a1 1 0 00-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg width="16" height="16" fill="var(--primary)" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.363 1.118l1.286 3.966c.3.922-.755 1.688-1.538 1.118l-3.38-2.455a1 1 0 00-1.175 0l-3.38 2.455c-.782.57-1.838-.196-1.538-1.118l1.286-3.966a1 1 0 00-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg width="16" height="16" fill="var(--muted)" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.363 1.118l1.286 3.966c.3.922-.755 1.688-1.538 1.118l-3.38-2.455a1 1 0 00-1.175 0l-3.38 2.455c-.782.57-1.838-.196-1.538-1.118l1.286-3.966a1 1 0 00-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+        </div>
+        <!-- Wishlist and share icons -->
+        <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+          <button aria-label="Add to wishlist" style="background: none; border: none; cursor: pointer; color: var(--primary);">
+            <!-- heart icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
+            </svg>
+          </button>
+          <button aria-label="Share" style="background: none; border: none; cursor: pointer; color: var(--primary);">
+            <!-- share icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12v3a4 4 0 004 4h8a4 4 0 004-4v-3"></path>
+              <polyline points="16 6 12 2 8 6"></polyline>
+              <line x1="12" y1="2" x2="12" y2="15"></line>
+            </svg>
+          </button>
+        </div>
+        <div style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);">BDT 550</div>
+        <p style="margin-bottom: 1rem;">One of literature’s most enduring love stories, this classic explores themes of class, family and personal growth with wit and insight.</p>
+        <ul style="list-style: none; padding-left: 1rem; margin-bottom: 1rem;">
+          <li>• Hardcover: 432 pages</li>
+          <li>• Language: English</li>
+          <li>• ISBN: 978-0-0000-0000-0</li>
+        </ul>
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+          <div style="display: flex; border: 1px solid var(--muted); border-radius: 12px; overflow: hidden;">
+            <button class="qty-decrease" style="padding: 0.5rem 0.75rem; background: none; border: none; cursor: pointer;">-</button>
+            <input type="number" min="1" value="1" class="qty-input" style="width: 3rem; text-align: center; border: none; outline: none;">
+            <button class="qty-increase" style="padding: 0.5rem 0.75rem; background: none; border: none; cursor: pointer;">+</button>
+          </div>
+          <button class="btn btn-primary" style="flex: 1 1 auto;">Add to Cart</button>
+        </div>
+        <p style="color: var(--secondary); font-size: 0.9rem;">Free shipping when you spend BDT 800 or more.</p>
+
+        <!-- Author info card -->
+        <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+          <img src="assets/jane_austen.jpg" alt="Jane Austen portrait" style="width: 80px; height: 100px; border-radius: 12px; object-fit: cover; box-shadow: 0 2px 4px var(--card-shadow);">
+          <div>
+            <h3 style="margin-bottom: 0.25rem; font-size: 1.1rem; color: var(--fg);">Jane Austen</h3>
+            <p style="font-size: 0.85rem; color: var(--secondary);">Jane Austen (1775–1817) was an English novelist known for her six major novels that critique the British landed gentry and highlight women’s dependence on marriage for social standing and economic security.</p>
+          </div>
+        </div>
+        <details style="margin-top: 1rem;">
+          <summary style="font-weight: 600; margin-bottom: 0.5rem; cursor: pointer;">Description</summary>
+          <p>First published in 1813, this timeless novel follows Elizabeth Bennet as she navigates social expectations, misunderstandings and the charms of Mr. Darcy in Georgian England.</p>
+        </details>
+        <details style="margin-top: 1rem;">
+          <summary style="font-weight  : 600; margin-bottom: 0.5rem; cursor: pointer;">Author</summary>
+          <p>Written by a renowned author whose keen observations of society and relationships have captivated readers for over two centuries.</p>
+        </details>
+        <details style="margin-top: 1rem;">
+          <summary style="font-weight: 600; margin-bottom: 0.5rem; cursor: pointer;">Shipping & Returns</summary>
+          <p>Orders ship within 2–3 business days. Returns accepted within 15 days of delivery. See our return policy for details.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Review section with user comments -->
+  <section style="padding-top: 0;">
+    <h2 style="margin-bottom: 1rem;">Customer Reviews</h2>
+    <div class="testimonial-list">
+      <div class="testimonial">
+        <p>“Gripping from start to finish. The historical details are meticulously researched, and the characters are unforgettable.”</p>
+        <div class="customer">— Anik R.</div>
+      </div>
+      <div class="testimonial">
+        <p>“A beautifully written story that kept me up all night. Highly recommended to anyone who loves historical fiction.”</p>
+        <div class="customer">— Tania S.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendations -->
+  <section style="padding-top: 0;">
+    <h2>You Might Also Like</h2>
+    <div class="product-row">
+      <div class="product-card">
+        <img src="assets/moby_dick.jpg" alt="Moby Dick cover">
+        <h3>Moby‑Dick</h3>
+        <p>Classic Novel</p>
+        <div class="price">BDT 580</div>
+      </div>
+      <div class="product-card">
+        <img src="assets/frankenstein.jpg" alt="Frankenstein cover">
+        <h3>Frankenstein</h3>
+        <p>Classic Novel</p>
+        <div class="price">BDT 630</div>
+      </div>
+      <div class="product-card">
+        <img src="assets/dracula.jpg" alt="Dracula cover">
+        <h3>Dracula</h3>
+        <p>Classic Novel</p>
+        <div class="price">BDT 600</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (reuse from home page) -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Shahitya Prakash</h4>
+        <p>Your trusted online bookstore bringing knowledge and stories to your doorstep.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li></li>
+          <li></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>Email: support@Shahitya Prakash.com</li>
+          <li>Phone: +880 123 456 789</li>
+          <li>Address: 123 Book Street, Dhaka</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
